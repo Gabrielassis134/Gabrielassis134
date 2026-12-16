@@ -2,7 +2,7 @@
 
 **`Desenvolvedor`**
 
-Me chamo Gabriel Assis Brasil, tenho 17 anos e sou natural de São Paulo, SP. Atualmente residindo em São Miguel do Oeste, SC, onde estou cursando o curso técnico em Eletromecânica no IFSC. Porém já cursos técnicos na área de desenvolvimento de sistemas, robótica e furturamente espero ingressar no curso de Engenharia da Computação na UTFPR em Pato Branco, PR. Atualmente participo da equipe de robótica SAR Dynamics do IFSC SMO, equipe essa que participa da maior competição de robótica do mundo para estudantes. Com isso já pssuo uma boa base em determinadas linguagens e tecnologias antes mesmo de ingressar na faculdade!
+Me chamo Gabriel Assis Brasil, tenho 17 anos e sou natural de São Paulo, SP. Atualmente residindo em São Miguel do Oeste, SC. Sou formado como Técnico em Eletromecânica. Porém possuo também cursos técnicos nas áreas de desenvolvimento de sistemas, robótica e furturamente espero ingressar no curso de Engenharia da Computação na UTFPR em Pato Branco, PR. Durante meu ensino médio, participei da equipe de robótica SAR Dynamics do IFSC SMO, equipe essa que participa da maior competição de robótica do mundo para estudantes. Com isso já possuo uma boa base em determinadas linguagens e tecnologias, antes mesmo de ingressar na faculdade!
 
 ---
 
