@@ -88,14 +88,6 @@ Me chamo Gabriel Assis Brasil, tenho 17 anos e sou natural de São Paulo, SP. At
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg"
 />
-<img 
-    align="left" 
-    alt="Vercel" 
-    title="Vercel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
-/>
 <br/>
 <br/>
 
